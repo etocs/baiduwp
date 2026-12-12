@@ -13,3 +13,15 @@ Thumbs.db
 public/update.json
 bdwp.db
 config/baiduwp.php
+
+# SQLite transaction sidecars can contain application data.
+bdwp.db-wal
+bdwp.db-shm
+bdwp.db-journal
+
+# Local configuration copies (keep .example.env trackable).
+.env.bak
+.env.local
+.env~
+/config/baiduwp.php.bak
+/config/baiduwp.php~
